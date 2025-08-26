@@ -1,0 +1,119 @@
+# === macOS ===
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Icon must end with two \r
+Icon?
+
+# Thumbnails
+._*
+
+# Files that might appear on external disk
+.Spotlight-V100
+.Trashes
+
+# === Swift Package Manager ===
+.build/
+/.swiftpm/xcode/
+/.swiftpm/cache/
+/.swiftpm/observability/
+Packages/
+
+# === Xcode ===
+DerivedData/
+*.xcworkspace/xcuserdata/
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.xcscmblueprint
+*.moved-aside
+
+# User-specific
+*.swp
+*.lock
+
+# === Build products ===
+build/
+Build/
+*.o
+*.dSYM/
+*.dSYM.zip
+*.ipa
+*.xcarchive
+*.framework
+*.xcframework
+*.a
+*.so
+*.dll
+*.dylib
+*.pkg
+*.tar.gz
+*.zip
+*.tmp
+*.log
+
+# App bundles (uncomment if you do NOT want to commit built .app bundles)
+# *.app
+
+# === Package Managers ===
+# CocoaPods
+Pods/
+*.podspec.lock
+Podfile.lock
+
+# Carthage
+Carthage/Build/
+Carthage/Checkouts/
+
+# Swift Package Index / Mint
+Mint/
+
+# === Fastlane ===
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+fastlane/readme.md
+
+# === SwiftGen / Sourcery generated (adjust if you commit generated code) ===
+# Generated/
+
+# === Crash / Profiling ===
+*.crash
+*.profdata
+*.lmprof
+*.gcno
+*.gcda
+
+# === Localization intermediate ===
+*.stringsdict~
+
+# === Swift Playgrounds ===
+timeline.xctimeline
+playground.xcworkspace
+
+# === Security / Provisioning (keep sensitive stuff out) ===
+*.p12
+*.mobileprovision
+*.provisionprofile
+*.der
+*.pem
+
+# === Environment / Secrets ===
+.env
+.env.*
+
+# === IDEs / Editors ===
+.idea/
+*.iml
+.vscode/
+
+# === Misc ===
+*.orig
+*.rej
+*.bak
+*.tmp
+*.DS_Store?
+
+# End of file
